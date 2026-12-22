@@ -1,0 +1,76 @@
+{
+  "name": "toktreemap",
+  "version": "1.0.0",
+  "description": "Visual AI context packer, interactive token treemap, dependency picker, and automatic secret redactor (CLI + Local Web UI).",
+  "keywords": [
+    "ai",
+    "llm",
+    "context",
+    "prompt",
+    "tokens",
+    "treemap",
+    "secret-scanner",
+    "redaction",
+    "cli",
+    "developer-tools",
+    "claude",
+    "chatgpt",
+    "deepseek",
+    "gemini"
+  ],
+  "license": "MIT",
+  "author": "yangli12138",
+  "homepage": "https://github.com/yangli12138/toktreemap#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yangli12138/toktreemap.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yangli12138/toktreemap/issues"
+  },
+  "type": "module",
+  "bin": {
+    "toktreemap": "dist/cli/index.js"
+  },
+  "main": "./dist/core/index.js",
+  "types": "./dist/core/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/core/index.js",
+      "types": "./dist/core/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README_zh.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "dev:web": "vite",
+    "build:core": "tsc -p tsconfig.build.json",
+    "build:web": "vite build",
+    "build": "npm run build:core && npm run build:web",
+    "typecheck": "tsc --noEmit && tsc -p web/tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "start": "node dist/cli/index.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
